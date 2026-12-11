@@ -9,7 +9,7 @@
 Claude Code에서 아래 두 명령을 실행한다.
 
 ```
-/plugin marketplace add msjung_dnotitia/natural-korean-writing
+/plugin marketplace add cm8908/natural-korean-writing
 /plugin install natural-korean-writing@natural-korean-writing
 ```
 
