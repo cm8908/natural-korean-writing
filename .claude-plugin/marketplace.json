@@ -1,0 +1,12 @@
+{
+  "name": "natural-korean-writing",
+  "description": "한국어 글쓰기 규칙 스킬을 배포하는 마켓플레이스.",
+  "owner": { "name": "msjung_dnotitia", "url": "https://github.com/msjung_dnotitia" },
+  "plugins": [
+    {
+      "name": "natural-korean-writing",
+      "source": "./",
+      "description": "한국어 글을 쓰거나 고칠 때 적용하는 글쓰기 규칙 스킬(natural-korean-writing)."
+    }
+  ]
+}

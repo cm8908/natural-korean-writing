@@ -1,0 +1,7 @@
+{
+  "name": "natural-korean-writing",
+  "description": "한국어 글을 쓰거나 고칠 때 적용하는 글쓰기 규칙 스킬. 낱말, 구와 조사, 문장, 문장부호, 고칠 때의 다섯 절로 된 패턴 목록이다.",
+  "version": "0.1.0",
+  "author": { "name": "msjung_dnotitia", "url": "https://github.com/msjung_dnotitia" },
+  "repository": "https://github.com/msjung_dnotitia/natural-korean-writing"
+}
